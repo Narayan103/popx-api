@@ -1,0 +1,136 @@
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f7f8f9;
+  padding: 48px 28px 0;
+}
+
+.content { flex: 1; }
+
+.title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 28px;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fieldGroup {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #fff;
+}
+
+.label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #7c3aed;
+  margin-bottom: 4px;
+}
+
+.required { color: #ef4444; margin-left: 1px; }
+
+.input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #374151;
+  background: transparent;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 500;
+}
+
+.input::placeholder { color: #9ca3af; }
+
+.radioGroup { padding: 4px 0; }
+
+.radioLabel {
+  font-size: 14px;
+  color: #374151;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.radioOptions {
+  display: flex;
+  gap: 28px;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #374151;
+  font-weight: 500;
+  position: relative;
+}
+
+.radioInput {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.radioCustom {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #d1d5db;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color 0.2s;
+}
+
+.radioInput:checked + .radioCustom {
+  border-color: #6d28d9;
+  background: radial-gradient(circle, #6d28d9 45%, transparent 45%);
+}
+
+.footer {
+  padding: 24px 0 40px;
+}
+
+.btnCreate {
+  width: 100%;
+  padding: 16px;
+  border-radius: 8px;
+  border: none;
+  background: #6d28d9;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btnCreate:hover { background: #5b21b6; }
+.btnCreate:active { transform: scale(0.98); }
+
+.fieldError {
+  border-color: #ef4444;
+}
+
+.errorMsg {
+  color: #ef4444;
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: -12px;
+  padding-left: 2px;
+}

@@ -1,0 +1,156 @@
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f7f8f9;
+}
+
+.header {
+  padding: 24px 20px 16px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 20px;
+  background: #fff;
+  margin: 12px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+
+.avatarWrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #ede9fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cameraBtn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #6d28d9;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.cameraBtn:hover { background: #5b21b6; }
+
+.name {
+  font-size: 17px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.email {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.bio {
+  padding: 20px;
+  margin: 0 12px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+
+.bio p {
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.divider {
+  height: 0;
+  margin: 20px 12px 0;
+  border: 1px dashed #d1d5db;
+}
+
+.initials {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-family: 'Nunito', sans-serif;
+}
+
+.noUser {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 16px;
+  padding: 40px;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.backBtn {
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: none;
+  background: #6d28d9;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+}
+
+.logoutBtn {
+  margin: 20px 12px;
+  padding: 14px;
+  width: calc(100% - 24px);
+  border-radius: 8px;
+  border: 2px solid #6d28d9;
+  background: transparent;
+  color: #6d28d9;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  transition: background 0.2s, color 0.2s;
+}
+
+.logoutBtn:hover {
+  background: #6d28d9;
+  color: #fff;
+}
